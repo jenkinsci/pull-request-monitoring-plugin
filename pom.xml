@@ -44,7 +44,7 @@
     <jenkins.baseline>2.580</jenkins.baseline>
     <jenkins.version>2.580.2</jenkins.version>
 
-    <errorprone.version>2.50.0</errorprone.version>
+    <errorprone.version>2.53.0</errorprone.version>
     <gitHubRepo>jenkinsci/${project.artifactId}-plugin</gitHubRepo>
     <ban-junit4-imports.skip>false</ban-junit4-imports.skip>
     <muuri-api.version>0.9.5-3</muuri-api.version>
